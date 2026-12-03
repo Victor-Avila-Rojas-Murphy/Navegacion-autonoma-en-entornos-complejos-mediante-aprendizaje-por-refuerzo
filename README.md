@@ -1,0 +1,2 @@
+# Navegacion-autonoma-en-entornos-complejos-mediante-aprendizaje-por-refuerzo
+Esta memoria presenta el desarrollo y evaluación de una arquitectura híbrida de navegación  autónoma para robots móviles en entornos complejos y estrechos. El enfoque propuesto  combina planificación global clásica con una política local aprendida, con el propósito de  comparar su desempeño frente a un sistema tradicional de navegación.
